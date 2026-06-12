@@ -39,6 +39,8 @@
  * Tetris screen control.
  */
 
+#include <termios.h>
+
 #include <sys/ioctl.h>
 
 #include <err.h>
